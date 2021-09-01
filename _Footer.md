@@ -1,5 +1,5 @@
-# Content:
-* Documentation about Custom Effects
-* Documentation about Custom Expressions
-* Documentation about Custom Events
-* Documentation about Custom Conditions
+# You can find documentation about:
+* Custom Effects
+* Custom Expressions
+* Custom Events
+* Custom Conditions
