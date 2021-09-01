@@ -31,6 +31,8 @@ returns/changes/removes variable %string%
 ### ~`GET` `SET` `ADD` `DELETE` `player property headshot[s]) [kills]` -> number~
 ### ~`GET` `SET` `ADD` `DELETE` `player property total damage` -> number~
 
+
+
 ## Useful function links
 
 ### [`function respawnPlayer(player: player), [penalty: boolean] = true)`](https://github.com/mamytema/snowdown-wiki/wiki/Assets#function-respawnplayerplayer-player-penalty-boolean--true)
