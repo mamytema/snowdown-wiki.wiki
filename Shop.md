@@ -25,7 +25,7 @@ sets player's metadata tag to gui with size 6, with borders and preset items
 opens guns shop to player
 
 ### buyItem(player: player, slot: number, item: item)`
-buys item
+buys item and sets it to their toolbar **slot** to the item
 
 ## Core Functions
 
