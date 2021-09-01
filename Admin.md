@@ -46,7 +46,11 @@ hides you from players
 ### `effect make %player% (soft|silent| unvanish`
 makes you show up again to everyone
 
+## Functions
 
-
+### `function allVanishedAdmins(player: player)`
+sends all vanished admin message reminder to player
+### `function sendAllVanishedAdminsToAdmins()`
+runs `function allVanishedAdmins(player: player)` to all admins with permission `vanish.see`
 ***
 
