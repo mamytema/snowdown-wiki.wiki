@@ -5,7 +5,6 @@
 # General Framework
 Admin stuff is stored in Core/Menu/Admin/...\
 Majority of features comes from: **vanish**\
-Vanish uses metadata tags: "vanished",  & "hardVanished" they are either **true**, or **<none>**
 
 # Documentation
 
