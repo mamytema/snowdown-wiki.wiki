@@ -9,6 +9,8 @@ Vanish uses metadata tags: "vanished",  & "hardVanished" they are either **true*
 
 # Documentation
 
+all stored in Vanish.sk
+
 ## Conditions
 
 ### `condition %player% is{n't| not} (soft|silent) vanished`
