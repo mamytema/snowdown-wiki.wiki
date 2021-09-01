@@ -9,7 +9,7 @@ Vanish uses metadata tags: "vanished",  & "hardVanished" they are either **true*
 
 # Documentation
 
-all stored in Vanish.sk
+all conditions/effects stored in Admin/Vanish.sk
 
 ## Conditions
 
