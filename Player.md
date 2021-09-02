@@ -50,13 +50,18 @@ returns/changes variable %string%
 ### `condition %player% {has|has(n't| not)} scope[d]`
 returns true/false based on condition
 
+## Effects
+
+### `effect make %player% {scope|unscope}[ing]`
+makes player loose the virtual pumpkin thus making player unscope
+
 ## Functions
 
 ### `function getGear(player: player)` -> items
 returns player's tool player's offhand tool, player's helmet, chestplate, leggings and boots in this order\
 ![](https://cdn.discordapp.com/attachments/824691332478926858/882648677531910264/small.png)\
-does not return players toolbar only player's held and equipped items,
-for such function look into this property
+does not return players toolbar only player's held and equipped items\
+for such function look into [this property](https://github.com/mamytema/snowdown-wiki/wiki/Player#get-set-offline-player-property-tool-slot-number---item)
 
 ## Useful function links
 
