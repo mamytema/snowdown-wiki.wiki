@@ -6,20 +6,23 @@ All custom stuff related to player **data** and stuff
 ## Properties
 
 `GET` `SET` `ADD` `REMOVE` `player property snow` -> number 
-player's ammo of sorts has get, set, add and remove features
+player's ammo
 
 `GET` `player property snow` -> number **[PLACEHOLDER]**
-returns player's max snow\
+returns player's max snow
 
 ![](https://cdn.discordapp.com/attachments/824691332478926858/882638942225199134/tipsmall.png)\
 always returns 100
 
-`GET` `SET` `offline player property tool [slot] %number%` -> item
-%number% being 1 for SnowGuns, 2 for Melees, 3 for Perks\
+`GET` `SET` `offline player property tool [slot] %number%` -> item\
+%number% being
+1. SnowGuns
+2. Melees
+3. Perks\
 anything apart from that will return nothing
 
-`GET` `SET` `ADD` `DELETE` `offline player property %string% statistic` -> number
-returns/changes/removes variable %string%
+`GET` `SET` `ADD` `DELETE` `offline player property %string% statistic` -> number\
+returns/changes variable %string%
 
 ~`GET` `SET` `ADD` `DELETE` `player property kills` -> number~
 
