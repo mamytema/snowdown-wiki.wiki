@@ -56,7 +56,7 @@ returns true/false based on condition
 returns player's tool player's offhand tool, player's helmet, chestplate, leggings and boots in this order\
 ![](https://cdn.discordapp.com/attachments/824691332478926858/882648677531910264/small.png)\
 does not return players toolbar only player's held and equipped items,
-for such function look into 
+for such function look into this property
 
 ## Useful function links
 
