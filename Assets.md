@@ -5,13 +5,14 @@ Assets is a folder in Core and has a lot of useful skripts
 
 ## Options
 
-### `option testing = false` (by default `false`)
+`option testing = false` (by default `false`)
 if `true` prevents the check of spawn region\
 by default false, should only be changed in testing
 
 ## Conditions
 
-### `condition %location% is (at|in) spawn`
+`condition %location% is (at|in) spawn`
+
 ![](https://cdn.discordapp.com/attachments/824691332478926858/882648677531910264/small.png)\
 will always return true if `option testing` is `true`\
 \
@@ -19,11 +20,11 @@ returns true if location is in region *spawn*
 
 ## Functions
 
-### `function respawnPlayer(player: player), [penalty: boolean] = true)`
+`function respawnPlayer(player: player), [penalty: boolean] = true)`
 respawns player resetting majority of their statistics, runs `function removeMine`\
 resets killstreak, snow and other stuff\
 if **penalty** is `false`, it will not add 1 death to player, if `true` (by default), it will
 
-### `function respawnPlayerWithoutTeleporting(player: player)`
+`function respawnPlayerWithoutTeleporting(player: player)`
 resets players inventory and tools (armor too)
 
