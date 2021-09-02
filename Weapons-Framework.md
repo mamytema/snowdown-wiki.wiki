@@ -9,8 +9,10 @@ as in general the framework structure of the entire Weapons/ is quite poor, need
 
 ## Effects
 
+### [`condition %player% {has|has(n't| not)} scope[d]`](https://github.com/mamytema/snowdown-wiki/wiki/Player#effect-make-player-scopeunscopeing)
+
 ### `effect deal %number% damage to [the] %player1% caused by %player2% with [%text1%][( and|,| with)] [%text2%]
-each variable and what it means:\
+each variable and what it means:
 * %number%: damage in health points
 * %player1%: victim of attack
 * %player2%: attacker
