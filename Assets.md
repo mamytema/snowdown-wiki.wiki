@@ -21,10 +21,25 @@ returns true if location is in region *spawn*
 ## Functions
 
 `function respawnPlayer(player: player), [penalty: boolean] = true)`
-respawns player resetting majority of their statistics, runs `function removeMine`\
+
+ * Respawns player resetting majority of their statistics, runs `function removeMine`\
 resets killstreak, snow and other stuff\
 if **penalty** is `false`, it will not add 1 death to player, if `true` (by default), it will
 
 `function respawnPlayerWithoutTeleporting(player: player)`
-resets players inventory and tools (armor too)
 
+ * Resets players inventory and tools (armor too)
+
+# Spread.sk
+## Functions
+`function vectorInsideUnitSphere() :: vector:`
+
+ * Gets a random vector from a sphere. Used in the spread(...) function for calculations
+
+`function vectorInsideUnitDome() :: vector:`
+
+ * Gets a random vector from a dome (half sphere). Used in explosions e.g. Snownade for calculations
+
+`function spread(dir: vector, spread: number) :: vector:`
+
+ * Used when shooting to create spread/innacuracy in the shots. Accepts a direction and a max offset degree as parameters
