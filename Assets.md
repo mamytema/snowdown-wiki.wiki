@@ -54,7 +54,7 @@ Used to send an achievement toast popup to a player. There are 3 different types
 
 # Bossbar.sk
 
-##Effects
+## Effects
 
 `effect send bossbar %string% to %player% for %timespan%:`
 
@@ -63,8 +63,6 @@ Send a bossbar to a player for specific duration. The string will be the display
 ![](https://cdn.discordapp.com/attachments/824691332478926858/882648677531910264/small.png)
  * Currently the bossbar is hardcoded to be blue
  * Currently only one bossbar is supported per player
-
-
 
 `effect (stop|clear|remove) bossbar of %player%:`
 
