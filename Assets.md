@@ -65,6 +65,7 @@ Send a bossbar to a player for specific duration. The string will be the display
  * Currently only one bossbar is supported per player
 
 
+
 `effect (stop|clear|remove) bossbar of %player%:`
 
 Clears the bossbar being shown to the player
