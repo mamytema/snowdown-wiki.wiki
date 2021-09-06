@@ -51,3 +51,20 @@ effect send {task|challenge|goal} toast titled %string%[( with|,| and) desc[ript
 ```
 
 Used to send an achievement toast popup to a player. There are 3 different types: Task, Challenge, and Goal, each having its own hardcoded into MC message, color and/or sound. The title will be the displayed text. Description won't be visiable to the player unless they open their achievements MC tab in the correct momeny. Icon will be the displayed icon and the last optional parameter is the player this will be sent to
+
+# Bossbar.sk
+
+##Effects
+
+`effect send bossbar %string% to %player% for %timespan%:`
+
+Send a bossbar to a player for specific duration. The string will be the displayed text. The value of the bossbar will gradually decrease to 0 in the duration of the given timespan.
+
+![](https://cdn.discordapp.com/attachments/824691332478926858/882648677531910264/small.png)
+ * Currently the bossbar is hardcoded to be blue
+ * Currently only one bossbar is supported per player
+
+
+`effect (stop|clear|remove) bossbar of %player%:`
+
+Clears the bossbar being shown to the player
