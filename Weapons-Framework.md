@@ -9,9 +9,10 @@ as in general the framework structure of the entire Weapons/ is quite poor, need
 
 ## Effects
 
-### [`condition %player% {has|has(n't| not)} scope[d]`](https://github.com/mamytema/snowdown-wiki/wiki/Player#effect-make-player-scopeunscopeing)
+[`condition %player% {has|has(n't| not)} scope[d]`](https://github.com/mamytema/snowdown-wiki/wiki/Player#effect-make-player-scopeunscopeing)
 
-### `effect deal %number% damage to [the] %player1% caused by %player2% with [%text1%][( and|,| with)] [%text2%]
+`effect deal %number% damage to [the] %player1% caused by %player2% with [%text1%][( and|,| with)] [%text2%]`
+
 each variable and what it means:
 * %number%: damage in health points
 * %player1%: victim of attack
@@ -27,7 +28,8 @@ each variable and what it means:
     + "poison mine kill"
     + "impact grenade kill"
 
-### `effect kill rewards [depending on] %text% to %player%`
+`effect kill rewards [depending on] %text% to %player%`
+
 gives kill reward %text% to player\
 %text% being one of these:
 + "ranged kill"
@@ -44,7 +46,8 @@ Internal effect to be used only by Damage.sk from AssetsDamage.sk. Use outside i
 
 ## Functions
 
-### `function checkPlayerKillstreak(victim: player, attacker: player)`
+`function checkPlayerKillstreak(victim: player, attacker: player)`
+
 resets victim's killstreak to 0\
 adds 1 death to victim\
 does calculations to victims best kill streak\
@@ -53,5 +56,5 @@ runs `function respawnPlayerWithoutTeleporting()` on the attacker if killstreak 
 ![](https://cdn.discordapp.com/attachments/824691332478926858/882648677531910264/small.png)\
 Internal function to be used only by Damage.sk from AssetsDamage.sk. Use outside is not recommended
 
-### `function sendDeathMessage(victim: player, attacker: player, message: string)`
+`function sendDeathMessage(victim: player, attacker: player, message: string)`
 sends death message to everyone with specific setting on
