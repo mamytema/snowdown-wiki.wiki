@@ -67,31 +67,63 @@ Recently rewritten in an event-based style, the Perks skript allows easy managme
 
 Called whenever a perk is used. The event is called when you right click non edible items, or consume an edible item if the custom nbt tag "Perk" is set.
 It calls with the following event-specific data expressions:
-`event-item` - the clicked item
-`event-perk` - the name of the perk
-`event-block` - the clicked block, if there is one
+
+* `event-item` - the clicked item
+
+* `event-perk` - the name of the perk
+
+* `event-block` - the clicked block, if there is one
+
 It calls with the following event-values:
-`player` - the player
+
+* `player` - the player
 
 ## Functions
+
 A perk specific function, for now is
+
 `removeHealingEffects(player: player)`
 
 This is used to remove the Medkit and Bandage healings from the player
 
 ## Registering a new perk
+
 To register a new perk the following code is added to that perk's file:
+
 ```vb
 event "perkPerkNameUsed":
 	patterns: 
 		perk perk name use
 	event-values: player
 ```
+
 This will create a new event `on perk perk name use:` for a perk called "PerkName"
 
+## Coding the perk
+
 Adding the logic to the perk is also straight forward:
+
 ```vb
 on perk perk name use:
 	event is not cancelled
 	# perk actions
 ```
+
+## Accessing data
+
+Accessing the event-specific data from perk events happens by adding the following code:
+
+For e.g. `event-item`
+
+```vb
+expression event-item:
+	return type: item type
+	usable in:
+		custom event "perkPerkNameUsed"
+	get:
+		return event.getData("item")
+```
+
+## Canceling the event
+
+Cancelling an `on perk use` event won't apply cooldown to the item if there is one and will also not perform the perk action.
