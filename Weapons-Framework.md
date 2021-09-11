@@ -127,3 +127,21 @@ expression event-item:
 ## Canceling the event
 
 Cancelling an `on perk use` event won't apply cooldown to the item if there is one and will also not perform the perk action.
+
+## Perk NBT Values
+* `ItemCooldown` - cooldown for use in ticks. E.g. 20 is 1 second
+* `Perk` - the name of the perk. E.g. "Snownade"
+* `Value` - TODO _soon_ - will be used as value for the perk
+
+### Using NBT Values in the event
+
+This will be used for Value mainly
+
+```vb
+expression event-value:
+	return type: number
+	usable in:
+		custom event "perkPerkNameUsed"
+	get:
+		return (tag "Value" of nbt of event.getData("item")) ? 0
+```
